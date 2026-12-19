@@ -44,7 +44,7 @@ Weitere Benutzer (Rolle *Benutzer* oder *Admin*) legst du später unter **Einste
 <img src="https://raw.githubusercontent.com/darksoon/AniWorld-Downloader-Plus/main/docs/images/de/settings-library.webp" width="820">
 
 - **Bibliothek aktivieren** – blendet die Seite Bibliothek ein.
-- **Weitere Bibliotheken** – zusätzliche Ordner (z. B. „Anime“, „Serien“, „Filme: Action“). Jeder lässt sich im Download-Dialog als Ziel wählen und wird bei der Vollständigkeitsprüfung mitgeprüft.
+- **Eigene Pfade** – zusätzliche Ordner (z. B. „Anime“, „Serien“, „Filme: Action“). Jeder lässt sich im Download-Dialog als Ziel wählen und wird bei der Vollständigkeitsprüfung mitgeprüft.
 - **Auto-Sync** – siehe [Auto-Sync & Merkliste](Auto-Sync-und-Merkliste).
 
 ### Benachrichtigungen
