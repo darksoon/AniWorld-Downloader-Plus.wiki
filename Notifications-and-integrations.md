@@ -1,6 +1,6 @@
 # Notifications & integrations
 
-[← Auto-Sync & watch list](Auto-Sync-and-watch-list) · **Deutsch:** [Benachrichtigungen](Benachrichtigungen-und-Anbindungen)
+[← Users & requests](Users-and-requests) · **Deutsch:** [Benachrichtigungen](Benachrichtigungen-und-Anbindungen)
 
 ## Telegram
 

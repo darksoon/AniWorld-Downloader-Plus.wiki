@@ -95,7 +95,7 @@ Toggles: `1` = on, `0` = off. Secrets (tokens, passwords, API keys) are left emp
 | `ANIWORLD_ENABLE_AUTOSYNC` | `0` | Automatically queue missing AniWorld episodes on a schedule. |
 | `ANIWORLD_AUTOSYNC_NEW_ONLY` | `0` | Queue only the newly announced episodes and leave earlier gaps alone. |
 | `ANIWORLD_AUTOSYNC_BACKFILL` | `0` | Also fill the gaps the completeness check found in series without a new episode. Series switched off with the cloud in the library are left alone. |
-| `ANIWORLD_WATCHLIST_HOURS` | `4` | Homelab: hours between watch list checks (series waiting for the German dub) |
+| `ANIWORLD_WATCHLIST_HOURS` | `4` | Hours between watch list checks (series waiting for the German dub) |
 | `ANIWORLD_AUTOSYNC_MODE` | `interval` | interval runs after the configured delay. cron runs at fixed local times. |
 | `ANIWORLD_AUTOSYNC_INTERVAL` | `24h` | Examples: 6h, 90m, 1h30m. Bare numbers are hours. |
 | `ANIWORLD_AUTOSYNC_CRON` | `0 3 * * *` | Five-field cron or plain language, such as "every day at 3am". |
@@ -118,6 +118,13 @@ Toggles: `1` = on, `0` = off. Secrets (tokens, passwords, API keys) are left emp
 | `ANIWORLD_WEB_AUTH` | `0` | Enable username/password login. Set both admin fields to create the first admin. |
 | `ANIWORLD_WEB_ADMIN_USER` | – |  |
 | `ANIWORLD_WEB_ADMIN_PASS` | – |  |
+| `ANIWORLD_WEB_SESSION_DAYS` | `1` | Days a sign-in lasts without a visit. |
+| `ANIWORLD_REQUESTS` | `1` | Downloads of normal users need an approval. `0`: every user downloads directly. |
+| `ANIWORLD_REQUEST_LIMIT` | `0` | Requests per user in 7 days, `0` means no limit. |
+| `ANIWORLD_JELLYFIN_URL` | – | Jellyfin server whose accounts may sign in. Empty means off. |
+| `ANIWORLD_JELLYFIN_ADMINS` | `1` | Jellyfin admins become admins here. |
+
+Explained in [Users & requests](Users-and-requests).
 
 ## OIDC single sign-on
 

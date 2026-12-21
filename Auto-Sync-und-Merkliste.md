@@ -43,4 +43,4 @@ Was dann passiert:
 
 Die Seite **Merkliste** (Seitenleiste) zeigt alle gemerkten Serien mit Stand (*Wartet auf Deutsch*, *Auf Deutsch da · n eingereiht*, *Prüfung fehlgeschlagen*) und wann zuletzt geprüft wurde. **Jetzt prüfen** prüft sofort, **Entfernen** nimmt eine Serie von der Liste.
 
-Weiter: **[Benachrichtigungen & Anbindungen →](Benachrichtigungen-und-Anbindungen)**
+Weiter: **[Benutzer & Anfragen →](Benutzer-und-Anfragen)**

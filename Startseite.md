@@ -13,10 +13,11 @@ AniWorld-Downloader Plus lädt Anime, Serien und Filme herunter. Du suchst auf d
 3. **[Rundgang Weboberfläche](Rundgang-Weboberflaeche)** – Suche, Download-Dialog, Warteschlange, Captchas, Verlauf, Glocke, Handy.
 4. **[Bibliothek & Vollständigkeit](Bibliothek)** – wie Ordner gelesen werden, was „fehlt“ bedeutet, kaputte Dateien, Zuordnung von Hand.
 5. **[Auto-Sync & Merkliste](Auto-Sync-und-Merkliste)** – neue Folgen nach Zeitplan, Serien, die auf die deutsche Synchro warten.
-6. **[Benachrichtigungen & Anbindungen](Benachrichtigungen-und-Anbindungen)** – Telegram, Jellyfin/Plex-Webhook, Discord-Bot, API-Schlüssel.
-7. **[CLI](CLI-DE)** – der Befehl `aniworldplus` und seine Unterbefehle.
-8. **[Konfiguration](Konfiguration)** – alle Einstellungen in `~/.aniworld/.env`.
-9. **[Probleme & FAQ](Probleme-und-FAQ)** – Captchas, Hoster, Sprachen, Reverse Proxy.
+6. **[Benutzer & Anfragen](Benutzer-und-Anfragen)** – freiwillig: Konten, Anmeldung mit Jellyfin, Downloads freigeben.
+7. **[Benachrichtigungen & Anbindungen](Benachrichtigungen-und-Anbindungen)** – Telegram, Jellyfin/Plex-Webhook, Discord-Bot, API-Schlüssel.
+8. **[CLI](CLI-DE)** – der Befehl `aniworldplus` und seine Unterbefehle.
+9. **[Konfiguration](Konfiguration)** – alle Einstellungen in `~/.aniworld/.env`.
+10. **[Probleme & FAQ](Probleme-und-FAQ)** – Captchas, Hoster, Sprachen, Reverse Proxy.
 
 ## In einer Minute
 

@@ -1,6 +1,6 @@
 # Benachrichtigungen & Anbindungen
 
-[← Auto-Sync & Merkliste](Auto-Sync-und-Merkliste) · **English:** [Notifications & integrations](Notifications-and-integrations)
+[← Benutzer & Anfragen](Benutzer-und-Anfragen) · **English:** [Notifications & integrations](Notifications-and-integrations)
 
 ## Telegram
 
