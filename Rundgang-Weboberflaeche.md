@@ -6,10 +6,19 @@
 
 <img src="https://raw.githubusercontent.com/darksoon/AniWorld-Downloader-Plus/main/docs/images/de/home.webp" width="820">
 
-- **Suche** auf der Seite, die du unter dem Feld auswählst (AniWorld, SerienStream, MegaKino, FilmPalast, Filmo, MangaFire …). **Zufall** schlägt einen Titel vor.
+- **Suche** auf der Seite, die du unter dem Feld auswählst (AniWorld, SerienStream, MegaKino, FilmPalast, Filmo, Mediathek, MangaFire …). **Zufall** schlägt einen Titel vor.
 - Die **Statuszeile** unter der Suche zeigt die Warteschlange (wartend, braucht einen Blick), ob Downloads pausiert sind und wie viel Platz frei ist. Ein Tipp darauf öffnet die Warteschlange.
 - **Deine Bibliothek** zeigt Titel, die du schon hast, mit Hinweis, wenn online neue Folgen da sind.
 - Weiter unten: Neu diese Woche, Genres und Reihen pro Seite.
+
+### Mediathek
+
+Unter **Mediathek** findest du Filme, Serien, Dokus und Konzerte von ARD, ZDF, ARTE, KiKA, ORF, SRF und den dritten Programmen, kostenlos und legal. Die Liste stammt von [MediathekViewWeb](https://mediathekviewweb.de), die Dateien kommen direkt vom Sender, meist in Full HD.
+
+- Serien mit nummerierten Folgen erscheinen als eine Serie mit Staffeln, alles andere als einzelner Film.
+- Fassungen mit Audiodeskription, Gebärdensprache oder in anderen Sprachen und Trailer lässt die App weg.
+- Die Sender nehmen Sendungen nach einer Weile wieder heraus. Dann meldet der Download, dass sie nicht mehr in der Mediathek ist.
+- ORF und SRF geben manches nur im eigenen Land frei.
 
 ### Suchergebnisse
 
@@ -37,6 +46,12 @@ Gruppiert in **Lädt**, **Wartet**, **Braucht einen Blick** und **Fertig**.
 - Der **Zeitfenster-Balken** zeigt, wann geladen werden darf.
 - Pro Eintrag: Fortschritt, Geschwindigkeit, Hoster, aktuelle Folge. Im Menü: **Erneut versuchen**, **Fehlende nachladen** (nur die fehlgeschlagenen Folgen), **Abbrechen** und **Entfernen**.
 - **Braucht einen Blick** sammelt Einträge mit Problemen: ein ausgefallener Hoster, eine fehlende Sprache, ein ungelöstes Captcha.
+
+### Zweite Sprache
+
+Lädst du eine Folge, die du schon hast, in einer anderen Sprache, kommt sie als weitere Tonspur in dieselbe Datei. Beide Fassungen fangen oft nicht gleich an. Die App vergleicht deshalb Musik und Geräusche an acht Stellen und schiebt den neuen Ton passend. Fehlt in einer Fassung eine Szene, bleibt deine Datei, wie sie ist, und die Warteschlange meldet *Tonspur passt nicht zum Bild*.
+
+Dafür braucht es `numpy` (in Docker und `aniworld-plus[all]` enthalten, sonst `aniworld-plus[align]`). Ohne das Paket, oder wenn der Vergleich nichts Eindeutiges ergibt, zählt nur die Länge: höchstens 5 Sekunden Unterschied.
 
 ### Captchas
 

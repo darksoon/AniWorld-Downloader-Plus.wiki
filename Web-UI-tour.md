@@ -6,10 +6,19 @@
 
 <img src="https://raw.githubusercontent.com/darksoon/AniWorld-Downloader-Plus/main/docs/images/en/home.webp" width="820">
 
-- **Search** across the site you pick below the field (AniWorld, SerienStream, MegaKino, FilmPalast, Filmo, MangaFire …). **Random** suggests a title.
+- **Search** across the site you pick below the field (AniWorld, SerienStream, MegaKino, FilmPalast, Filmo, Mediathek, MangaFire …). **Random** suggests a title.
 - The **status line** under the search shows the queue (waiting, needs a look), whether downloads are paused and how much disk space is left. Tap it to open the queue.
 - **Your library** shows titles you already have, with a badge when new episodes are available online.
 - Further down: new this week, genres, and per-site rows.
+
+### Mediathek
+
+**Mediathek** lists films, series, documentaries and concerts of the German-language public broadcasters: ARD, ZDF, ARTE, KiKA, ORF, SRF and the regional channels, free and legal. The list comes from [MediathekViewWeb](https://mediathekviewweb.de), the files straight from the broadcaster, mostly in Full HD.
+
+- Series with numbered episodes appear as one series with seasons, everything else as a single film.
+- Versions with audio description, sign language or in other languages and trailers are left out.
+- Broadcasters take programmes down after a while. The download then says that it is no longer in the Mediathek.
+- ORF and SRF release some programmes in their own country only.
 
 ### Search results
 
@@ -37,6 +46,12 @@ Grouped into **Downloading**, **Waiting**, **Needs a look** and **Done**.
 - The **download window bar** shows when downloads are allowed.
 - Per entry: progress, speed, hoster, current episode. The menu offers **Retry**, **Retry missing** (only the episodes that failed), **Cancel** and **Remove**.
 - **Needs a look** collects entries with problems: a hoster that failed, a missing language, a captcha nobody solved.
+
+### Second language
+
+When you download an episode you already have in another language, it goes into the same file as a further audio track. The two versions often do not start at the same moment. The app therefore compares music and noises at eight spots and moves the new sound into place. If one version lacks a scene, your file stays as it is and the queue says *The audio does not fit the picture*.
+
+This needs `numpy` (included in Docker and `aniworld-plus[all]`, otherwise `aniworld-plus[align]`). Without it, or when the comparison is not conclusive, only the length counts: at most 5 seconds difference.
 
 ### Captchas
 
